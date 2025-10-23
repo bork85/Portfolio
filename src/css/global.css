@@ -1,0 +1,35 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+body {
+    width: 100vw;
+    min-height: 100vh;
+    background-image: url("../assets/bg.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #ffffff;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    padding: 1rem;
+    overflow-x: hidden;
+}
+
+main {
+    width: 100%;
+    max-width: 1024px;
+    height: 100%;    
+    border-radius: 1rem;
+    padding: 1rem;
+    box-shadow: 0 0 10px 0 #C2FFCB;
+}
+
+a {
+    text-decoration: none;
+    color: #ffffff;
+}
